@@ -351,6 +351,31 @@ figcaption,.credit{font-size:13px;color:var(--mute);line-height:1.45}
   .foot .wrap{grid-template-columns:1fr}
   .lightbox .lbp,.lightbox .lbn{top:auto;bottom:12px;margin:0}
 }
+/* tools & apps */
+.tk-app{padding-top:clamp(56px,7vw,104px)}
+.tk-app+.tk-app{margin-top:clamp(56px,7vw,104px);border-top:1px solid var(--rule)}
+.tk-shot{margin:0}
+.tk-shot a{display:block}
+.tk-shot img{width:100%;border:1px solid var(--rule)}
+.tk-shot figcaption{padding-top:10px}
+.tk-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+.tk-info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px 56px;align-items:start;margin-bottom:clamp(28px,3.5vw,48px)}
+.tk-info h2{font-size:clamp(32px,3.9vw,54px);font-weight:800;font-stretch:112%;text-transform:uppercase;line-height:.95;margin-top:6px}
+.tk-info p{margin:0 0 14px;max-width:36em}
+.tk-info .pk{margin:0}
+.tk-info .btns{margin-top:22px}
+.tk-home{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
+.tk-card{display:block;text-decoration:none}
+.tk-card:hover{color:var(--ink)}
+.tk-pic{aspect-ratio:16/9;overflow:hidden;background:var(--floor);border:1px solid var(--rule)}
+.tk-pic img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.1,1)}
+.tk-card:hover .tk-pic img,.tk-card:focus-visible .tk-pic img{transform:scale(1.03)}
+.tk-card h3{font-size:clamp(22px,2.2vw,30px);font-weight:800;font-stretch:105%;text-transform:uppercase;transition:color .3s}
+.tk-card:hover h3{color:var(--gel)}
+.tk-card .ps{font-size:15px;max-width:34em}
+@media (max-width:800px){.tk-info{grid-template-columns:1fr}}
+@media (max-width:600px){.tk-home,.tk-row{grid-template-columns:1fr}.tk-nx{display:none}.top nav{gap:2px 12px}}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
@@ -405,7 +430,7 @@ html[data-theme="stone"] .cband .credits div{border-color:#C3BDB2}
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html">Ryan Jenkins</a>
-<nav aria-label="Main"><a href="work.html" aria-current="page">Work</a><a href="about.html">About</a><a href="cv.html">CV</a><a href="personal-work.html">Personal Work</a><a href="contact.html">Contact</a></nav>
+<nav aria-label="Main"><a href="work.html" aria-current="page">Work</a><a href="about.html">About</a><a href="cv.html">CV</a><a href="tools-and-apps.html" aria-label="Tools &amp; Apps">Tools<span class="tk-nx"> &amp; Apps</span></a><a href="personal-work.html">Personal Work</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main id="main">
 <section class="wrap proj"><h1>Work</h1><p class="lede">Technical direction, production and camera work for artists, festivals and institutions.</p><div class="wlist"><a class="wrow" href="air.html"><div class="wimg"><img style="view-transition-name:p-air" src="img/1788098492357_camille_henrot_0730_baranova-2496-s.jpg" srcset="img/1788098492357_camille_henrot_0730_baranova-2496-s.jpg 800w, img/1788098492357_camille_henrot_0730_baranova-2496.jpg 2000w" sizes="(max-width: 800px) 100vw, 60vw" width="2500" height="1667" alt="Camille Henrot, Commedia dell’arte, AIR 2026" loading="lazy" decoding="async"></div><div class="wtxt"><p class="pk">Technical direction · 2024–present</p><h2>AIR Festival, Aspen Art Museum</h2><p class="wlead">I lead the technical realization of every commission, performance, keynote and talk at AIR, the Aspen Art Museum’s flagship festival, working with artists from early concept through live presentation, and I’m responsible for documenting the full program.</p><span class="wgo">See the project →</span></div></a><a class="wrow" href="university-theatre.html"><div class="wimg"><div class="wstat"><b>2.55M</b><span>subscribers on CS50’s YouTube channel</span></div></div><div class="wtxt"><p class="pk">Director of Technical Operations · 2026–present</p><h2>University Theatre &amp; Regent Theatre / CS50</h2><p class="wlead">As Director of Technical Operations for CS50 / University Theatre, I build the spaces and systems where CS50 is made: a new black box production facility, a modernized historic theatre, and a 4K control room for live streaming and virtual production.</p><span class="wgo">See the project →</span></div></a><a class="wrow" href="freelance.html"><div class="wimg"><img style="view-transition-name:p-freelance" src="img/luger-volume-iii-turbine-hall-s.jpg" srcset="img/luger-volume-iii-turbine-hall-s.jpg 800w, img/luger-volume-iii-turbine-hall.jpg 2000w" sizes="(max-width: 800px) 100vw, 60vw" width="2500" height="1666" alt="Cannupa Hanska Luger, VOLUME (III), White Bay Power Station, 2026" loading="lazy" decoding="async"></div><div class="wtxt"><p class="pk">Producer, editor, DP &amp; colorist · 2022–present</p><h2>Freelance</h2><p class="wart">Cannupa Hanska Luger, Beatriz Cortez, Marina Rosenfeld, Lucy Raven, Grisha Coleman</p><p class="wlead">Alongside my staff roles I work freelance as a technical producer, technical director, editor, director of photography and colorist. These are recent projects.</p><span class="wgo">See the project →</span></div></a><a class="wrow" href="empac.html"><div class="wimg"><img style="view-transition-name:p-empac" src="img/1487863461951_2015_charlie_atlas_175-s.jpg" srcset="img/1487863461951_2015_charlie_atlas_175-s.jpg 800w, img/1487863461951_2015_charlie_atlas_175.jpg 2000w" sizes="(max-width: 800px) 100vw, 60vw" width="2500" height="1668" alt="Charles Atlas, Rashaun Mitchell &amp; Silas Riener, Tesseract, at EMPAC" loading="lazy" decoding="async"></div><div class="wtxt"><p class="pk">Video engineering &amp; production · 2008–2024</p><h2>EMPAC</h2><p class="wart">Experimental Media and Performing Arts Center, Rensselaer</p><p class="wlead">For sixteen years at EMPAC, the Experimental Media and Performing Arts Center at Rensselaer, I partnered with commissioned artists from development through premiere, designing, installing and running video installations and multimedia performances, and serving as EMPAC’s in-house director of photography, Steadicam operator, editor and colorist.</p><span class="wgo">See the project →</span></div></a><a class="wrow" href="camera.html"><div class="wimg"><img style="view-transition-name:p-camera" src="img/1487858729610_image-asset-s.jpg" srcset="img/1487858729610_image-asset-s.jpg 800w, img/1487858729610_image-asset.jpg 2000w" sizes="(max-width: 800px) 100vw, 60vw" width="2500" height="1667" alt="Steadicam operator filming a performer" loading="lazy" decoding="async"></div><div class="wtxt"><p class="pk">Steadicam, camera &amp; DP · Reel &amp; stills</p><h2>Camera &amp; Steadicam</h2><p class="wlead">Steadicam operator, camera operator and director of photography for artists’ films, dance and live performance, from <em>Tesseract</em>’s 3D film and live show to work with Martine Syms, Will Rawls, M. Lamar and Cannupa Hanska Luger.</p><span class="wgo">See the project →</span></div></a></div></section>
