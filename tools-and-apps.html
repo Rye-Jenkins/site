@@ -359,6 +359,7 @@ figcaption,.credit{font-size:13px;color:var(--mute);line-height:1.45}
 .tk-shot img{width:100%;border:1px solid var(--rule)}
 .tk-shot figcaption{padding-top:10px}
 .tk-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+.tk-row.tk-two{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
 .tk-info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px 56px;align-items:start;margin-bottom:clamp(28px,3.5vw,48px)}
 .tk-info h2{font-size:clamp(32px,3.9vw,54px);font-weight:800;font-stretch:112%;text-transform:uppercase;line-height:.95;margin-top:6px}
 .tk-info p{margin:0 0 14px;max-width:36em}
@@ -375,7 +376,7 @@ figcaption,.credit{font-size:13px;color:var(--mute);line-height:1.45}
 .tk-card .ps{font-size:15px;max-width:34em}
 @media (max-width:1100px){.tk-home{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:800px){.tk-info{grid-template-columns:1fr}}
-@media (max-width:600px){.tk-home,.tk-row{grid-template-columns:1fr}.tk-nx{display:none}.top nav{gap:2px 12px}}
+@media (max-width:600px){.tk-home,.tk-row,.tk-row.tk-two{grid-template-columns:1fr}.tk-nx{display:none}.top nav{gap:2px 12px}}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -450,7 +451,7 @@ html[data-theme="stone"] .cband .credits div{border-color:#C3BDB2}
 <p>It sends fill and key to an ATEM switcher through a Blackmagic UltraStudio, or into OBS, and a director can run it from Bitfocus Companion.</p>
 <div class="btns"><a class="btn" href="https://github.com/Rye-Jenkins/Dryfly">Code on GitHub ↗</a></div></div></div>
 <figure class="tk-shot"><img src="img/app-dryfly-cues-s.jpg" srcset="img/app-dryfly-cues-s.jpg 800w, img/app-dryfly-cues.jpg 2000w" sizes="(max-width: 1320px) 92vw, 1240px" width="2000" height="1213" alt="Dryfly running a show: the program monitor, the next cue, a cue list with a GO button, and the cue’s settings" loading="lazy" decoding="async"><figcaption>Running a sample show from the cue list, with the speaker’s name and slides on air.</figcaption></figure>
-<div class="tk-row"><figure class="tk-shot"><img src="img/app-dryfly-themes-s.jpg" srcset="img/app-dryfly-themes-s.jpg 800w, img/app-dryfly-themes.jpg 2000w" sizes="(max-width: 600px) 100vw, 33vw" width="2000" height="1121" alt="Dryfly’s graphics list beside a set of theme previews" loading="lazy" decoding="async"><figcaption>Graphics, with a preview of every theme</figcaption></figure><figure class="tk-shot"><img src="img/app-dryfly-quote-s.jpg" srcset="img/app-dryfly-quote-s.jpg 800w, img/app-dryfly-quote.jpg 1067w" sizes="(max-width: 600px) 100vw, 33vw" width="1067" height="598" alt="A pull quote and a speaker’s name over a sample camera picture" loading="lazy" decoding="async"><figcaption>A name and a pull quote on air</figcaption></figure><figure class="tk-shot"><img src="img/app-dryfly-stinger-s.jpg" srcset="img/app-dryfly-stinger-s.jpg 800w, img/app-dryfly-stinger.jpg 1067w" sizes="(max-width: 600px) 100vw, 33vw" width="1067" height="598" alt="Stepped red, white and blue bars sweeping across the program" loading="lazy" decoding="async"><figcaption>A stinger sweeping across the screen</figcaption></figure></div>
+<div class="tk-row tk-two"><figure class="tk-shot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/app-dryfly-lower-thirds-still.jpg"><img src="img/app-dryfly-lower-thirds.webp" width="960" height="540" alt="Animation: four speakers’ names and titles come on and off screen, each in a different theme" loading="lazy" decoding="async"></picture><figcaption>Lower thirds in four of the built-in themes</figcaption></figure><figure class="tk-shot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/app-dryfly-stingers-still.jpg"><img src="img/app-dryfly-stingers.webp" width="960" height="540" alt="Animation: a theatre curtain, colored bars, ribbons and a clapperboard each cover the screen while the camera changes" loading="lazy" decoding="async"></picture><figcaption>Four stingers, each hiding a camera cut</figcaption></figure><figure class="tk-shot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/app-dryfly-graphics-still.jpg"><img src="img/app-dryfly-graphics.webp" width="960" height="540" alt="Animation: a pull quote, a coming up list and a banner come on and off screen" loading="lazy" decoding="async"></picture><figcaption>A pull quote, a schedule and a banner</figcaption></figure><figure class="tk-shot"><img src="img/app-dryfly-themes-s.jpg" srcset="img/app-dryfly-themes-s.jpg 800w, img/app-dryfly-themes.jpg 2000w" sizes="(max-width: 600px) 92vw, 610px" width="2000" height="1121" alt="Dryfly’s graphics list beside a set of theme previews" loading="lazy" decoding="async"><figcaption>Graphics, with a preview of every theme</figcaption></figure></div>
 </article>
 <article class="tk-app" id="condense">
 <div class="tk-info"><div><p class="pk">Chrome extension</p><h2>Condense</h2></div>
