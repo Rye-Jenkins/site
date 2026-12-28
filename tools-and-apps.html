@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tools &amp; Apps — Ryan Jenkins</title>
 <meta name="claude:search" content="Portfolio website for a technical director and producer working in contemporary art, performance and film. Visitors browse selected projects with photo galleries and embedded videos, read an about page and CV, and find contact details. Clean black-and-white, image-led layout in a modern sans-serif, like an artist or studio portfolio.">
-<meta name="description" content="Software by Ryan Jenkins: BeamerBuddy, a browser-based 3D projection planner; Condense, a Chrome extension that turns articles into slides; and Flick, a Mac app that converts files from a ring menu in Finder.">
+<meta name="description" content="Software by Ryan Jenkins: BeamerBuddy, a browser-based 3D projection planner; Dryfly, live graphics for shows; Condense, a Chrome extension that turns articles into slides; and Flick, a Mac app that converts files from a ring menu in Finder.">
 <link rel="canonical" href="https://www.ryanjenkins.work/tools-and-apps">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ryan Jenkins">
 <meta property="og:title" content="Tools &amp; Apps — Ryan Jenkins">
-<meta property="og:description" content="Software by Ryan Jenkins: BeamerBuddy, a browser-based 3D projection planner; Condense, a Chrome extension that turns articles into slides; and Flick, a Mac app that converts files from a ring menu in Finder.">
+<meta property="og:description" content="Software by Ryan Jenkins: BeamerBuddy, a browser-based 3D projection planner; Dryfly, live graphics for shows; Condense, a Chrome extension that turns articles into slides; and Flick, a Mac app that converts files from a ring menu in Finder.">
 <meta property="og:url" content="https://www.ryanjenkins.work/tools-and-apps">
 <meta property="og:image" content="https://www.ryanjenkins.work/img/app-beamerbuddy-360-room.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -364,7 +364,7 @@ figcaption,.credit{font-size:13px;color:var(--mute);line-height:1.45}
 .tk-info p{margin:0 0 14px;max-width:36em}
 .tk-info .pk{margin:0}
 .tk-info .btns{margin-top:22px}
-.tk-home{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
+.tk-home{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 28px}
 .tk-card{display:block;text-decoration:none}
 .tk-card:hover{color:var(--ink)}
 .tk-pic{aspect-ratio:16/9;overflow:hidden;background:var(--floor);border:1px solid var(--rule)}
@@ -373,6 +373,7 @@ figcaption,.credit{font-size:13px;color:var(--mute);line-height:1.45}
 .tk-card h3{font-size:clamp(22px,2.2vw,30px);font-weight:800;font-stretch:105%;text-transform:uppercase;transition:color .3s}
 .tk-card:hover h3{color:var(--gel)}
 .tk-card .ps{font-size:15px;max-width:34em}
+@media (max-width:1100px){.tk-home{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:800px){.tk-info{grid-template-columns:1fr}}
 @media (max-width:600px){.tk-home,.tk-row{grid-template-columns:1fr}.tk-nx{display:none}.top nav{gap:2px 12px}}
 
@@ -433,7 +434,7 @@ html[data-theme="stone"] .cband .credits div{border-color:#C3BDB2}
 <nav aria-label="Main"><a href="work.html">Work</a><a href="about.html">About</a><a href="cv.html">CV</a><a href="tools-and-apps.html" aria-current="page" aria-label="Tools &amp; Apps">Tools<span class="tk-nx"> &amp; Apps</span></a><a href="personal-work.html">Personal Work</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main id="main">
-<section class="wrap proj"><h1>Tools &amp; Apps</h1><p class="lede">Software I’m building for projection, presentations and media work.</p>
+<section class="wrap proj"><h1>Tools &amp; Apps</h1><p class="lede">Software I’m building for projection, live shows, presentations and media work.</p>
 <article class="tk-app" id="beamerbuddy">
 <div class="tk-info"><div><p class="pk">Runs in your browser</p><h2>BeamerBuddy</h2></div>
 <div><p>A 3D planner for projection in galleries, theatres and outdoor sites. Lay out the room, choose projectors and lenses, and see where each picture lands, how bright it is and who will cast a shadow.</p>
@@ -441,6 +442,14 @@ html[data-theme="stone"] .cband .credits div{border-color:#C3BDB2}
 <div class="btns"><a class="btn" href="https://rye-jenkins.github.io/BeamerBuddy/">Open BeamerBuddy</a><a class="btn ghost" href="https://github.com/Rye-Jenkins/BeamerBuddy">Code on GitHub ↗</a></div></div></div>
 <figure class="tk-shot"><a href="https://rye-jenkins.github.io/BeamerBuddy/" aria-label="Open BeamerBuddy"><img src="img/app-beamerbuddy-360-room-s.jpg" srcset="img/app-beamerbuddy-360-room-s.jpg 800w, img/app-beamerbuddy-360-room.jpg 2000w" sizes="(max-width: 1320px) 92vw, 1240px" width="2000" height="1250" alt="BeamerBuddy showing a 360-degree projection room with six projectors and a brightness map" decoding="async"></a><figcaption>Six projectors covering a 360° screen, with brightness shown as color.</figcaption></figure>
 <div class="tk-row"><figure class="tk-shot"><img src="img/app-beamerbuddy-gallery-s.jpg" srcset="img/app-beamerbuddy-gallery-s.jpg 800w, img/app-beamerbuddy-gallery.jpg 1475w" sizes="(max-width: 600px) 100vw, 33vw" width="1475" height="982" alt="A gallery plan with two projectors blended on a wall and one aimed at the floor" loading="lazy" decoding="async"><figcaption>Gallery: blended wall and floor</figcaption></figure><figure class="tk-shot"><img src="img/app-beamerbuddy-band-s.jpg" srcset="img/app-beamerbuddy-band-s.jpg 800w, img/app-beamerbuddy-band.jpg 1475w" sizes="(max-width: 600px) 100vw, 33vw" width="1475" height="982" alt="A band and audience in front of a projection wall" loading="lazy" decoding="async"><figcaption>Band in front of a projection wall</figcaption></figure><figure class="tk-shot"><img src="img/app-beamerbuddy-theatre-s.jpg" srcset="img/app-beamerbuddy-theatre-s.jpg 800w, img/app-beamerbuddy-theatre.jpg 1475w" sizes="(max-width: 600px) 100vw, 33vw" width="1475" height="982" alt="A proscenium theatre with a full raked house" loading="lazy" decoding="async"><figcaption>Proscenium theatre with an audience</figcaption></figure></div>
+</article>
+<article class="tk-app" id="dryfly">
+<div class="tk-info"><div><p class="pk">Mac app</p><h2>Dryfly</h2></div>
+<div><p>Live graphics for talks and shows. One operator puts names, tickers, video and transitions on air, moves the presenter’s slides around the screen, and runs it all from a cue list.</p>
+<p>It sends fill and key to an ATEM switcher through a Blackmagic UltraStudio, or into OBS, and a director can run it from Bitfocus Companion.</p>
+<div class="btns"><a class="btn" href="https://github.com/Rye-Jenkins/Dryfly">Code on GitHub ↗</a></div></div></div>
+<figure class="tk-shot"><img src="img/app-dryfly-lecture-s.jpg" srcset="img/app-dryfly-lecture-s.jpg 800w, img/app-dryfly-lecture.jpg 1920w" sizes="(max-width: 1320px) 92vw, 1240px" width="1920" height="1080" alt="A lower third with a speaker’s name over a drawing of a lecture on stage" loading="lazy" decoding="async"><figcaption>Dryfly’s lower third over one of the sample camera pictures it includes for planning a show.</figcaption></figure>
+<div class="tk-row"><figure class="tk-shot"><img src="img/app-dryfly-news-desk-s.jpg" srcset="img/app-dryfly-news-desk-s.jpg 800w, img/app-dryfly-news-desk.jpg 1920w" sizes="(max-width: 600px) 100vw, 33vw" width="1920" height="1080" alt="The lower third over a drawing of a news desk" loading="lazy" decoding="async"><figcaption>News desk</figcaption></figure><figure class="tk-shot"><img src="img/app-dryfly-podcast-s.jpg" srcset="img/app-dryfly-podcast-s.jpg 800w, img/app-dryfly-podcast.jpg 1920w" sizes="(max-width: 600px) 100vw, 33vw" width="1920" height="1080" alt="The lower third over a drawing of a podcast studio" loading="lazy" decoding="async"><figcaption>Podcast</figcaption></figure><figure class="tk-shot"><img src="img/app-dryfly-keynote-s.jpg" srcset="img/app-dryfly-keynote-s.jpg 800w, img/app-dryfly-keynote.jpg 1920w" sizes="(max-width: 600px) 100vw, 33vw" width="1920" height="1080" alt="The lower third over a drawing of a keynote" loading="lazy" decoding="async"><figcaption>Keynote</figcaption></figure></div>
 </article>
 <article class="tk-app" id="condense">
 <div class="tk-info"><div><p class="pk">Chrome extension</p><h2>Condense</h2></div>
